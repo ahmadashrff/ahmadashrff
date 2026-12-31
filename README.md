@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Ahmad Ashraf 👋
 
-<!--
-**ahmadashrff/ahmadashrff** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior .NET Backend Developer and final-year Information Systems student based in Giza, Egypt. I build desktop and backend applications with C# and .NET, with a focus on clean, layered architecture and practical business systems.
 
-Here are some ideas to get you started:
+## Tech stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Languages:** C#
+- **Backend:** ASP.NET Core, .NET
+- **Desktop:** Windows Forms
+- **Database:** SQL Server
+- **Tools:** Git, GitHub, Visual Studio
+
+## Featured projects
+
+### [Clean-Cut](https://github.com/ahmadashrff/Clean-Cut)
+A C# WinForms barbershop management system built for a real barbershop, using 3-Tier Architecture. It handles customers, services, appointments, and payments, and ships with a ready-to-use installation file.
+
+### [Driving-Vehicle-License-Department (DVLD)](https://github.com/ahmadashrff/Driving-Vehicle-License-Department)
+A C# WinForms application for managing driving licenses — issuance, renewals, and related records — built with a 3-Tier Architecture for better organization and maintainability.
+
+## Links
+
+- 💼 LinkedIn: https://www.linkedin.com/in/ahmadashrff/
+- 🐙 GitHub: https://github.com/ahmadashrff
